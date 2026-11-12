@@ -1,7 +1,7 @@
 import { CheckCircle2, Users, Cpu, Code2, Globe, Database, Cloud, Zap, ShieldCheck, Headphones, Trophy } from 'lucide-react';
-import aboutHeroImg from '../../assets/ourservice/about-hero.png';
-import aboutTeamImg from '../../assets/ourservice/about-team.png';
-import aboutWhyChooseUsImg from '../../assets/ourservice/about-why-choose-us.png';
+import aboutHeroImg from '../../assets/ourservice/about-hero.webp';
+import aboutTeamImg from '../../assets/ourservice/about-team.webp';
+import aboutWhyChooseUsImg from '../../assets/ourservice/about-why-choose-us.webp';
 
 export function AboutPage() {
     const services = [

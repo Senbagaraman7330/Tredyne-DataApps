@@ -1,6 +1,6 @@
 import { Facebook, Twitter, Linkedin, Instagram, Mail, Phone, MapPin } from "lucide-react";
 import { Link } from "react-router-dom";
-import LogoPng from "../assets/Logo.png";
+import LogoPng from "../assets/Logo.webp";
 
 export function Footer() {
     return (

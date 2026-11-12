@@ -5,7 +5,7 @@ import { ServiceWhyChooseUs } from "./ServiceWhyChooseUs";
 import { ServiceProcess } from "./ServiceProcess";
 import { ServiceFAQ } from "./ServiceFAQ";
 import { Monitor, Users, Zap, LifeBuoy, ArrowRight, Mail, Phone, MapPin } from "lucide-react";
-import softwareImg from "../../assets/ourservice/software-development.png";
+import softwareImg from "../../assets/ourservice/software-development.webp";
 
 export function SoftwareDevelopmentPage() {
     const features = [

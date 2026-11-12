@@ -1,16 +1,16 @@
 
-import javaImg from "../assets/ourservice/java.png";
-import amazonImg from "../assets/ourservice/amazon.png";
-import amazon2Img from "../assets/ourservice/amazon2.png";
-import awsImg from "../assets/ourservice/aws.png";
-import stormImg from "../assets/ourservice/storm.png";
-import dockerImg from "../assets/ourservice/docker.png";
-import tensorFlowImg from "../assets/ourservice/tensorFlow.png";
-import nodeImg from "../assets/ourservice/node.png";
-import oracleImg from "../assets/ourservice/oracle.png";
-import jmeterImg from "../assets/ourservice/jmeter.png";
-import mongoDBImg from "../assets/ourservice/mongoDB.png";
-import mysqlImg from "../assets/ourservice/mysql.png";
+import javaImg from "../assets/ourservice/java.webp";
+import amazonImg from "../assets/ourservice/amazon.webp";
+import amazon2Img from "../assets/ourservice/amazon2.webp";
+import awsImg from "../assets/ourservice/aws.webp";
+import stormImg from "../assets/ourservice/storm.webp";
+import dockerImg from "../assets/ourservice/docker.webp";
+import tensorFlowImg from "../assets/ourservice/tensorFlow.webp";
+import nodeImg from "../assets/ourservice/node.webp";
+import oracleImg from "../assets/ourservice/oracle.webp";
+import jmeterImg from "../assets/ourservice/jmeter.webp";
+import mongoDBImg from "../assets/ourservice/mongoDB.webp";
+import mysqlImg from "../assets/ourservice/mysql.webp";
 
 const technologies = [
     { name: "Java", src: javaImg },

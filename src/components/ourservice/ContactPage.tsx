@@ -1,5 +1,5 @@
 import { Mail, Phone, MapPin, ArrowRight } from 'lucide-react';
-import contactHeroImg from '../../assets/ourservice/contact-hero.png';
+import contactHeroImg from '../../assets/ourservice/contact-hero.webp';
 
 export function ContactPage() {
     return (

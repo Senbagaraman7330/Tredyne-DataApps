@@ -5,7 +5,7 @@ import { ServiceWhyChooseUs } from "./ServiceWhyChooseUs";
 import { ServiceProcess } from "./ServiceProcess";
 import { ServiceFAQ } from "./ServiceFAQ";
 import { Users, Handshake, Clock, Headphones, Mail, Phone, MapPin, ArrowRight } from "lucide-react";
-import appDevPremium from "../../assets/ourservice/app_development_premium.png";
+import appDevPremium from "../../assets/ourservice/app_development_premium.webp";
 
 export function AppDevelopmentPage() {
     const features = [

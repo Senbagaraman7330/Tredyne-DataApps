@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import Logo1Png from "../assets/Logo1.png";
+import Logo1Png from "../assets/Logo1.webp";
 
 export function SplashLoader() {
     const [loading, setLoading] = useState(true);

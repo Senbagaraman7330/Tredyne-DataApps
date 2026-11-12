@@ -5,7 +5,7 @@ import { ServiceWhyChooseUs } from "./ServiceWhyChooseUs";
 import { ServiceProcess } from "./ServiceProcess";
 import { ServiceFAQ } from "./ServiceFAQ";
 import { Database, Clock, Layers, Headset, ArrowRight, Mail, Phone, MapPin } from "lucide-react";
-import backupRecoveryPremiumImg from "../../assets/ourservice/backup_recovery_premium.png";
+import backupRecoveryPremiumImg from "../../assets/ourservice/backup_recovery_premium.webp";
 
 export function BackupRecoveryPage() {
     const features = [

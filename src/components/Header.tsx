@@ -1,7 +1,7 @@
 import { Search, Menu, X, ChevronDown } from "lucide-react";
 import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
-import LogoPng from "../assets/Logo.png";
+import LogoPng from "../assets/Logo.webp";
 
 export function Header() {
     const [isScrolled, setIsScrolled] = useState(false);

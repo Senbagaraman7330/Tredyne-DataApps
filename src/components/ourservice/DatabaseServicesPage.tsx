@@ -5,7 +5,7 @@ import { ServiceWhyChooseUs } from "./ServiceWhyChooseUs";
 import { ServiceProcess } from "./ServiceProcess";
 import { ServiceFAQ } from "./ServiceFAQ";
 import { Database, ShieldCheck, Activity, Headphones, ArrowRight, Mail, Phone, MapPin } from "lucide-react";
-import databasePremiumImg from "../../assets/ourservice/database_premium.png";
+import databasePremiumImg from "../../assets/ourservice/database_premium.webp";
 
 export function DatabaseServicesPage() {
     const features = [

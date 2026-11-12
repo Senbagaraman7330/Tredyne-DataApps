@@ -5,7 +5,7 @@ import { ServiceWhyChooseUs } from "./ServiceWhyChooseUs";
 import { ServiceProcess } from "./ServiceProcess";
 import { ServiceFAQ } from "./ServiceFAQ";
 import { Cloud, Lock, RefreshCw, Server, ArrowRight, Mail, Phone, MapPin } from "lucide-react";
-import cloudCircuitImg from "../../assets/ourservice/cloud_circuit.png";
+import cloudCircuitImg from "../../assets/ourservice/cloud_circuit.webp";
 
 export function CloudServicesPage() {
     const features = [

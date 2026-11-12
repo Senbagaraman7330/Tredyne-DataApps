@@ -4,7 +4,7 @@ import { ServiceWhyChooseUs } from "./ServiceWhyChooseUs";
 import { ServiceProcess } from "./ServiceProcess";
 import { ServiceFAQ } from "./ServiceFAQ";
 import { Briefcase, UserPlus, Users, Gauge, Mail, Phone, MapPin, ArrowRight } from "lucide-react";
-import itConsultingPremium from "../../assets/ourservice/it_consulting_premium.png";
+import itConsultingPremium from "../../assets/ourservice/it_consulting_premium.webp";
 
 export function ITConsultingPage() {
     const features = [

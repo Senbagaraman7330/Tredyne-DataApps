@@ -1,12 +1,12 @@
 import { ArrowRight } from "lucide-react";
-import csccImg from "../assets/happyCustomers/CSCC.png";
-// import dataAppsImg from "../assets/happyCustomers/DataApps.png";
-import ecoAppsImg from "../assets/happyCustomers/EcoApps.png";
-import ggmsImg from "../assets/happyCustomers/GGMS.png";
-import liveSoundImg from "../assets/happyCustomers/LiveSoundTrading.png";
-import mImg from "../assets/happyCustomers/M.png";
-import countQuinaryImg from "../assets/happyCustomers/countQuinary.png";
-import holdingImg from "../assets/happyCustomers/holding.png";
+import csccImg from "../assets/happyCustomers/CSCC.webp";
+// import dataAppsImg from "../assets/happyCustomers/DataApps.webp";
+import ecoAppsImg from "../assets/happyCustomers/EcoApps.webp";
+import ggmsImg from "../assets/happyCustomers/GGMS.webp";
+import liveSoundImg from "../assets/happyCustomers/LiveSoundTrading.webp";
+import mImg from "../assets/happyCustomers/M.webp";
+import countQuinaryImg from "../assets/happyCustomers/countQuinary.webp";
+import holdingImg from "../assets/happyCustomers/holding.webp";
 
 const partners = [
     { name: "Holding", src: holdingImg },
