@@ -1,6 +1,6 @@
 import { ArrowRight } from "lucide-react";
 import csccImg from "../assets/happyCustomers/CSCC.png";
-import dataAppsImg from "../assets/happyCustomers/DataApps.png";
+// import dataAppsImg from "../assets/happyCustomers/DataApps.png";
 import ecoAppsImg from "../assets/happyCustomers/EcoApps.png";
 import ggmsImg from "../assets/happyCustomers/GGMS.png";
 import liveSoundImg from "../assets/happyCustomers/LiveSoundTrading.png";
@@ -13,7 +13,7 @@ const partners = [
     { name: "CSCC", src: csccImg },
     { name: "Live Sound Trading", src: liveSoundImg },
     { name: "CountQuinary", src: countQuinaryImg },
-    { name: "Data Apps", src: dataAppsImg },
+    // { name: "Data Apps", src: dataAppsImg },
     { name: "GGMS", src: ggmsImg },
     { name: "M", src: mImg },
     { name: "Eco Apps", src: ecoAppsImg },

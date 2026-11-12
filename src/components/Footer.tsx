@@ -36,7 +36,7 @@ export function Footer() {
                             <FooterLink label="About Us" to="/about" />
                             <FooterLink label="Our Services" to="/#services" isHash />
                             <FooterLink label="Contact Us" to="/contact" />
-                            <FooterLink label="Privacy Policy" to="#" />
+                            <FooterLink label="Privacy Policy" to="/privacy-policy" />
                             <FooterLink label="Terms & Conditions" to="#" />
                         </ul>
                     </div>
@@ -91,7 +91,7 @@ export function Footer() {
                             Copyright © {new Date().getFullYear()}. All Rights Reserved <span className="text-secondary font-bold">Tredyne Technology</span>.
                         </p>
                         <div className="flex items-center gap-6">
-                            <Link to="#" className="hover:text-white transition-colors">Privacy</Link>
+                            <Link to="/privacy-policy" className="hover:text-white transition-colors">Privacy</Link>
                             <Link to="#" className="hover:text-white transition-colors">Terms</Link>
                             <Link to="#" className="hover:text-white transition-colors">Cookies</Link>
                         </div>
@@ -152,4 +152,3 @@ function ContactItem({ icon: Icon, title, content, href }: { icon: any, title: s
     }
     return <div>{Content()}</div>;
 }
-

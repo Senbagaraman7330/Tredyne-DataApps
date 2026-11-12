@@ -17,6 +17,7 @@ import { ContactPage } from "./components/ourservice/ContactPage";
 import { AboutPage } from "./components/ourservice/AboutPage";
 import { ScrollToTop } from "./components/ScrollToTop";
 import { ScrollToTopHandler } from "./components/ScrollToTopHandler";
+import { PrivacyPolicyPage } from "./components/PrivacyPolicyPage";
 
 function App() {
   useEffect(() => {
@@ -61,6 +62,7 @@ function App() {
         <Route path="/service/app-development" element={<AppDevelopmentPage />} />
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/about" element={<AboutPage />} />
+        <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
       </Routes>
       <Footer />
       <ScrollToTop />
