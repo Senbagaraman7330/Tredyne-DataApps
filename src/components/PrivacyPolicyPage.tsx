@@ -25,7 +25,7 @@ export function PrivacyPolicyPage() {
                     </span>
                     <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">Privacy Policy</h1>
                     <nav aria-label="Breadcrumb" className="mt-3 flex items-center gap-1.5 text-xs text-slate-400">
-                        <span>Zero Technology</span>
+                        <span>Tredyne</span>
                         <span aria-hidden="true">/</span>
                         <span className="text-blue-400">Privacy Policy</span>
                     </nav>
