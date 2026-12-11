@@ -39,7 +39,7 @@ export function PrivacyPolicyPage() {
                             <span className="mb-2 inline-flex rounded bg-blue-50 px-2 py-1 text-[9px] font-bold uppercase tracking-wider text-blue-600">
                                 Application Privacy
                             </span>
-                            <h2 className="text-sm font-bold text-slate-900">WaterSort Mobile Application</h2>
+                            <h2 className="text-sm font-bold text-slate-900">All our Games and Applications</h2>
                             <p className="mt-1 text-[11px] text-slate-500">Available on the Google Play Store</p>
                         </div>
                         <div className="text-xs leading-5 text-slate-600 sm:text-right">
@@ -50,7 +50,7 @@ export function PrivacyPolicyPage() {
 
                     <article className="rounded-2xl border border-slate-100 bg-white px-5 py-6 shadow-lg shadow-slate-900/5 sm:px-8 sm:py-8">
                         <p className="mb-6 border-b border-slate-100 pb-5 text-xs leading-6 text-slate-600">
-                            This Privacy Policy describes how <strong className="font-semibold text-slate-800">Tredyne Software Pvt Ltd</strong> handles information in connection with the mobile application/Game <a className="font-semibold text-blue-600 hover:underline" href="https://play.google.com/store">WaterSort</a> available on the Google Play Store.
+                            This Privacy Policy describes how <strong className="font-semibold text-slate-800">Tredyne Software Pvt Ltd</strong> handles information in connection with the mobile Applications/Games available on the Google Play Store.
                         </p>
 
                         <section className="border-b border-slate-100 py-5 first:pt-0">
